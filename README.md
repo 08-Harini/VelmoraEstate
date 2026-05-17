@@ -1,6 +1,6 @@
 Velmora Estates is a modern luxury villa landing page designed for showcasing premium villas in Whitefield, Bengaluru. The project features a responsive UI, smooth navigation, elegant real estate styling, and Firebase Firestore integration for storing customer enquiries.
 
-Live Website  
+Live Website- https://08-harini.github.io/VelmoraEstate/ 
 
 
 Features
